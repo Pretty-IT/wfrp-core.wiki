@@ -6,7 +6,7 @@
 
 # Data structures
 - ```State``` - contains all character attributes: characteristics, skills, talents, wounds etc.
-- ```RollRequest`` - contains information about selected skill and weapon (if applicable) for attack/defence
+- ```RollRequest``` - contains information about selected skill and weapon (if applicable) for attack/defence
 - ```Environment``` - contains information about general and combat environment
 - ```Roll``` - contains information about selected test: target value, all applicable modifiers for a dice roll and test's SL as well as total roll modifier and test's SL
 - ```RollResult``` - contains information about made Dramatic Test
